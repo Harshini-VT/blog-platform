@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Blog Platform</h1>
+
+  <div class="auth">
+    <input type="text" id="username" placeholder="Username">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <hr>
+
+  <div class="create-post">
+    <input type="text" id="title" placeholder="Post Title">
+    <textarea id="content" placeholder="Write content"></textarea>
+
+    <button onclick="createPost()">Create Post</button>
+  </div>
+
+  <hr>
+
+  <div id="posts"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
